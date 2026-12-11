@@ -1,0 +1,15 @@
+# 1. Ignore everything in the repository
+*
+
+# 2. Un-ignore the .gitignore file itself so it gets tracked
+!.gitignore
+
+# 3. Un-ignore the build folder so Git can traverse into it
+!build/
+
+# 4. Ignore all contents inside the build folder
+build/*
+
+# 5. Un-ignore the specific web folder inside build
+!build/web/
+!build/web/**
