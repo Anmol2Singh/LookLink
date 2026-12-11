@@ -13,3 +13,5 @@ build/*
 # 5. Un-ignore the specific web folder inside build
 !build/web/
 !build/web/**
+
+!README.md
